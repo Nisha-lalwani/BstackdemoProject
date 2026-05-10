@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="tests.AddToCartTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="TC_004_addSingleItemToCart"/>
+          <include name="TC_006_removeItemFromCart"/>
+          <include name="setUp"/>
+          <include name="TC_005_addMultipleItemsToCart"/>
+        </methods>
+      </class> <!-- tests.AddToCartTest -->
+      <class name="tests.LogInTest">
+        <methods>
+          <include name="TC_003_emptyCredentials"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="TC_001_validLogin"/>
+          <include name="TC_002_invalidLogin"/>
+        </methods>
+      </class> <!-- tests.LogInTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
